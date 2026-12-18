@@ -320,7 +320,7 @@ export const clubs: Club[] = [
     area: "Mayfair",
     minSpend: "£600",
     musicPolicy: "Hip-Hop, RnB (upstairs), House (downstairs)",
-    dressCode: "Elegant and enforced. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers at the door's discretion. Black is the safe choice. Entry is 19+ with physical photo ID.",
+    dressCode: "Elegant and strictly checked. No sportswear, running trainers, shorts, caps or fancy dress; clean minimal trainers at the door's discretion. Black is the safe choice. Entry is 19+ with physical photo ID.",
     openingNights: "Wednesday, Thursday, Friday, Saturday",
     capacity: "Two floors (approx. 200 each)",
     birthdayRating: 4,
@@ -350,7 +350,7 @@ export const clubs: Club[] = [
     birthdayExtras:
       "Birthday extras at 99 Regent Street are arranged on request: tell us when you book if you want sparklers with the bottles or a cake brought to the table, and we will confirm what the venue can do on your night. The table minimum is spent on drinks, not charged on top, and it covers entry for everyone in the group. VIP and larger tables are quoted on request.",
     atmosphere:
-      "Dark panelling, warm low lighting, banquette seating and a long bar. Membership exists at the venue, though its details are not published, and we book tables and guestlist for non-members. The dress code is elegant and enforced, and the 19+ door is a year older than most London clubs. Upstairs is the social floor, built around the tables; downstairs is darker and more dance-focused.",
+      "Dark panelling, warm low lighting, banquette seating and a long bar. Membership exists at the venue, though its details are not published, and we book tables and guestlist for non-members. The dress code is elegant and strictly checked, and the 19+ door is a year older than most London clubs. Upstairs is the social floor, built around the tables; downstairs is darker and more dance-focused.",
     groupSizeAdvice:
       "The £600 starting minimum is the lowest of the clubs on this site: it is spent on drinks the group would order anyway, and it covers entry for everyone at the table. It rises with the night, the group size and the table's position, and VIP and larger tables are quoted on request. Friends who are not at the table can come on the guestlist, which is by request and open to mixed groups (it is not a ladies-only list), with entry free to about £50 depending on the night and arrival time; we confirm names and the night's terms before you go. For a bigger celebration, private hire is arranged through us, with capacities, minimums and terms on request.",
     proTip:

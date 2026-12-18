@@ -426,7 +426,7 @@ export const blogDataPart4: BlogPost[] = [
     faqs: [
       { question: "Do London clubs allow themed birthday outfits?", answer: "Most Mayfair clubs welcome themed outfits as long as they meet the standard requirements. Avoid full costumes, masks, or fancy dress. Themes built around colour coordination or era-inspired fashion work best and will not cause issues at the door." },
       { question: "What is the easiest birthday theme for a London club?", answer: "Black and gold. Every guest owns something black, and gold accessories are inexpensive and easy to find. It photographs well, passes every standard, and immediately makes the group look coordinated." },
-      { question: "Can clubs help with themed decorations for a birthday table?", answer: "Yes, many London clubs offer LED sparklers, personalised bottle labels, and balloon arrangements. Contact the venue at least a week in advance with your theme and colour scheme. Some venues like Maddox Club and Dear Darling have dedicated hosts who can match extras to your theme." },
+      { question: "Can clubs help with themed decorations for a birthday table?", answer: "Yes, many London clubs offer LED sparklers, personalised bottle labels, and balloon arrangements. Tell us your theme and colour scheme at least a week in advance and we arrange it with the venue. Some venues like Maddox Club and Dear Darling have dedicated hosts who can match extras to your theme." },
       { question: "Should I tell the club about my birthday theme in advance?", answer: "Always. Letting the venue know allows them to coordinate bottle presentations, lighting, and table decorations with your theme. The more notice you give, the more the club can do to make the night feel tailored to your group." },
     ],
   },

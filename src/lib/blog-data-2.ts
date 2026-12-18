@@ -213,7 +213,7 @@ export const blogDataPart2: BlogPost[] = [
         heading: "Planning a Birthday at 99 Regent Street",
         headingLevel: "h2",
         content: [
-          "Entry is for over 19s with physical photo ID, a year older than most London doors, so check ages across the whole group before you book: one 18-year-old guest can hold up the door for everyone, and for an 18th birthday [Rumour](/clubs/rumour-london) on Dover Street admits 18 and over. The dress code is elegant and enforced: no sportswear, running trainers, shorts, caps or fancy dress, clean minimal trainers at the door's discretion, and black is the safe choice.",
+          "Entry is for over 19s with physical photo ID, a year older than most London doors, so check ages across the whole group before you book: one 18-year-old guest can hold up the door for everyone, and for an 18th birthday [Rumour](/clubs/rumour-london) on Dover Street admits 18 and over. The dress code is elegant and strictly checked: no sportswear, running trainers, shorts, caps or fancy dress, clean minimal trainers at the door's discretion, and black is the safe choice.",
           "A table from £600 covers entry for the group and is spent on drinks, not charged on top; VIP and larger tables are quoted on request, and minimums rise with the night, group size and position. The guestlist is by request and mixed groups are welcome, with entry free to about £50 depending on the night and arrival time. Booking through us is free: send your date, group size and budget on WhatsApp and we will arrange the table and ask about sparklers, a cake or any other birthday extra.",
         ],
       },
